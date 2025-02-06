@@ -19,7 +19,6 @@ const Details = () => {
         });
     }
 
-
     return (
         <Stack 
         component='section'
@@ -33,14 +32,14 @@ const Details = () => {
         >
             <Title 
             text={
-                'Interesting to buy property'
+                'Apply for an Etherium-based Microloan'
                 } 
             textAlign={'center'}
             />
             <Paragraph 
             text={
-                'If you are interested to buy the property contact us we will call you. \
-                Shortly to fulfill you requirements and property.'
+                'Get instant access to affordable Etherium-based microloans. \
+                Apply now and start reaping the benefits of decentralized finance.'
             }
             maxWidth = {'sm'}
             mx={0}
@@ -93,7 +92,7 @@ const Details = () => {
                     }
                 }}
                 >
-                    send
+                    Apply Now
                 </Button>
             </Box>
         </Stack>

@@ -18,20 +18,23 @@ const GetInTouch = () => {
         sx={{
             py: 10,
             mx: 6,
+            fontFamily: 'Yatra One',
         }}
         >
             <Title 
             text={
-                'Contact us to buy property'
+                'Blockchain-based Microloans'
                 } 
             textAlign={'center'}
+            variant='h4'
+            sx={{ mt: 6 }}
             />
             <Paragraph 
             text={
-                'It is our commitment to ensure a professional and enjoyable \
-                new home buying experience for you. \
-                If you want to get a home to start living as a family in an \
-                area that you love click the button below.'
+                'We are proud to offer blockchain-based microloans to help \
+                homebuyers overcome financial barriers. Our platform ensures \
+                transparency, security, and efficiency in the loan process. \
+                Contact us to learn more about our blockchain-based microloans.'
             }
             maxWidth = {'sm'}
             mx={0}
@@ -56,9 +59,10 @@ const GetInTouch = () => {
                 }
             }}
             >
-                get in touch
+                Get in touch
             </Button>
- 
+
+            
         </Stack>
     )
 }

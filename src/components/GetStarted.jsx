@@ -6,9 +6,8 @@ import {
     Typography,
 } from '@mui/material'
 import Title from './Title'
-// img
-import imgDetail from '../assets/pexels-alex-staudinger-1732414.jpg';
-import imgDetail2 from '../assets/pexels-pixabay-271816.jpg';
+import imgDetail from '../assets/eth5.jpeg';
+import imgDetail2 from '../assets/eth4.jpeg';
 
 
 const GetStarted = () => {
@@ -18,27 +17,30 @@ const GetStarted = () => {
         flexDirection: 'column',
         justifyContent: 'center',
     })
-    
+
     const CustomTypography = styled(Typography) ({
-        fontSize: '1.1rem',
+        fontSize: '1.3rem',
         textAlign: 'start',
         lineHeight: '1.5',
         color: '#515151',
         marginTop: '1.5rem',
+        fontFamily: 'Almendra',
+        fontWeight: 400,
+        fontStyle: 'normal',
     })
 
     return (
-            
+
         <Grid container spacing={{ xs: 4, sm: 4, md: 0 }}   
         sx={{
             py: 10,
             px: 2,
-             
+
         }}
         >
             <CustomGridItem item xs={12} sm={8} md={6} 
             component = 'section'
-           
+
             >
                 <Box component='article'
                 sx={{
@@ -47,19 +49,19 @@ const GetStarted = () => {
                 >
                     <Title
                     text={
-                        'We make it easy for tenants and landlords'
+                        'Easily access affordable loans for micro-investments'
                     }
                     textAlign={'start'}
                     />
                     <CustomTypography>
-                        Listing are updated continuously so you<br />
-                        won't miss out on homes that just hit<br />
-                        market until you find your perfect home.
+                        Our blockchain-based microloans platform connects<br />
+                        borrowers with lenders in real-time, ensuring<br />
+                        fair and transparent financing options.
                     </CustomTypography> 
                 </Box>
 
             </CustomGridItem>
-            
+
             <Grid item xs={12} sm={4} md={6}>
                 <img src={imgDetail} alt="" 
                 style={{
@@ -92,14 +94,15 @@ const GetStarted = () => {
                 >
                     <Title
                     text={
-                        'Match with the best agent'
-                        
+                        'Trustworthy and secure lending'
+
                     }
                     textAlign={'start'}
                     />
                     <CustomTypography>
-                        Our verified partner Agents are local experts who<br /> 
-                        earn an average of 4.8/5 stars from buyers and sellers.
+                        Our blockchain technology ensures transparency and<br />
+                        security in the lending process, reducing fraud and<br />
+                        increasing trust among borrowers and lenders.
                     </CustomTypography>
                 </Box>
             </CustomGridItem>

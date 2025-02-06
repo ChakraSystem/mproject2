@@ -9,6 +9,8 @@ const Title = ({ text, textAlign }) => {
     sx={{ 
       fontWeight: '700',
       textAlign: textAlign,
+      fontFamily: "Yatra One",
+      fontStyle: "normal",
    }}
     >
       {text}
