@@ -9,18 +9,16 @@ import {
 // icons
 import SportsGymnasticsIcon from '@mui/icons-material/SportsGymnastics';
 import LocalParkingIcon from '@mui/icons-material/LocalParking';
-import ArrowCircleRightRoundedIcon from '@mui/icons-material/ArrowCircleRightRounded';
 import FastfoodOutlinedIcon from '@mui/icons-material/FastfoodOutlined';
 import PoolOutlinedIcon from '@mui/icons-material/PoolOutlined';
 import WifiPasswordIcon from '@mui/icons-material/WifiPassword';
-// components
 import Title from './Title'
 import Paragraph from './Paragraph'
 
 
 const Content = () => {
   return (    
-        <Grid container spacing={0}   
+        <Grid container spacing={2}   
         sx={{
             display: 'flex',
             flexDirection: 'row',
@@ -48,18 +46,19 @@ const Content = () => {
                     paddingTop: 1,
                 }}
                 >
-                    Property facilities
+                    Loan facilities
                 </Typography>
 
                 <Paragraph 
-                text={
-                    ' We have more 5000 reviews\
-                    and our customers trust on out quality\
-                    product and trust own our product.'
-                }
-                maxWidth = {'75%'}
-                mx={0}
-                textAlign={'start'}
+                    text={
+                        'We offer flexible, affordable, and convenient microloans\
+                        to help you meet your short-term financial needs.\
+                        Our mission is to create a supportive environment\
+                        where individuals can grow and thrive.'
+                    }
+                    maxWidth={'75%'}
+                    mx={0}
+                    textAlign={'start'}
                 />
             </Grid>
             
@@ -73,7 +72,6 @@ const Content = () => {
                     justifyContent: 'center',
                     alignItems: 'center',
                     textAlign: 'center',
-                    border: '1px solid #ccc',
                 }}>
                     <CardContent>
                         <IconButton>
@@ -105,7 +103,6 @@ const Content = () => {
                     justifyContent: 'center',
                     alignItems: 'center',
                     textAlign: 'center', 
-                    border: '1px solid #ccc'
                 }}>
                     <CardContent>
                         <IconButton>
@@ -127,30 +124,6 @@ const Content = () => {
                 </Card>
             </Grid>
 
-            <Grid item xs={12} sm={6} md={2}
-            sx={{
-                display: {xs: 'none', sm: 'block'},
-            }}  
-            >
-                <Card 
-                square={ true }
-                sx={{ 
-                    boxShadow: 'none',
-                    minHeight: 180,
-                    display: 'flex',
-                    flexDirection:'column',
-                    justifyContent: 'center',
-                    alignItems: 'center',
-                    textAlign: 'center',
-                }}>
-                    <CardContent>
-                        <ArrowCircleRightRoundedIcon
-                        fontSize="large"
-                        color="secondary" />
-                    </CardContent>
-                </Card>
-            </Grid>
-
             <Grid item xs={12} sm={6} md={3}>    
                 <Card 
                 square={ true }
@@ -161,7 +134,6 @@ const Content = () => {
                     justifyContent: 'center',
                     alignItems: 'center',
                     textAlign: 'center', 
-                    border: '1px solid #ccc'
                 }}>
                     <CardContent>
                         <IconButton>
@@ -193,7 +165,6 @@ const Content = () => {
                     justifyContent: 'center',
                     alignItems: 'center',
                     textAlign: 'center',                    
-                    border: '1px solid #ccc',
                 }}
                 >
                     <CardContent>
@@ -226,7 +197,6 @@ const Content = () => {
                     justifyContent: 'center',
                     alignItems: 'center',
                     textAlign: 'center', 
-                    border: '1px solid #ccc',
                 }}>
                     <CardContent>
                         <IconButton>
